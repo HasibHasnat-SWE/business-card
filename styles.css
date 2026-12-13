@@ -1,0 +1,22 @@
+body{
+    margin: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+.card{
+    border: 1px dotted blue;
+    border-bottom: 5px solid purple;
+
+    background: #ddebf8;
+
+
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    width: 400px;
+    margin: 0 auto;
+    text-align: center;
+}
+.avatar{
+    width: 150px;
+}
+
